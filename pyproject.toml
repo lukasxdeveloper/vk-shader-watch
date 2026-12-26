@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vk-shader-watch"
+version = "1.0.0"
+description = "Fast hot-reload watcher and dependency-aware batch compiler for GLSL/HLSL shaders to SPIR-V (glslc / glslangValidator)."
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "LukasX" }]
+requires-python = ">=3.10"
+keywords = ["vulkan", "spirv", "glsl", "hlsl", "shaders", "hot-reload", "cli"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development",
+    "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://github.com/lukasxdeveloper/vk-shader-watch"
+Issues = "https://github.com/lukasxdeveloper/vk-shader-watch/issues"
+"LukasX Games" = "https://lukasxgames.vercel.app"
+
+[project.scripts]
+vk-shader-watch = "vk_shader_watch.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+vk_shader_watch = ["py.typed"]
